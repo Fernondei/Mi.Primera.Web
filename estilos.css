@@ -1,0 +1,27 @@
+
+body{
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color:lightgray;
+}
+
+/*Titulo principal*/
+h1{
+    color: blue;
+}
+
+p{
+    font-size: 25px;
+}
+
+img{
+    width: 500px;
+    border-radius: 20px;
+}
+
+/* Aplicamos estilos a los elementos que tengan la clase tarjeta*/
+.target{
+    background-color: rgb(81, 192, 233);
+
+    padding: 20px;
+}
